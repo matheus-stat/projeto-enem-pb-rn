@@ -137,7 +137,7 @@ qqnorm(
   notas_pb,
   main = "Q-Q Plot - Paraíba",
   xlab = "Quantis teóricos",
-  ylab = "Quantis amostrais",
+  ylab = "Quantis observados",
   col = "lightblue",
   pch = 19,
   cex = 0.2
@@ -150,7 +150,7 @@ qqnorm(
   notas_rn,
   main = "Q-Q Plot - Rio Grande do Norte",
   xlab = "Quantis teóricos",
-  ylab = "Quantis amostrais",
+  ylab = "Quantis observados",
   col = "lightgreen",
   pch = 19,
   cex = 0.2
