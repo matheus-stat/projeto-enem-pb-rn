@@ -1,6 +1,15 @@
 
 library(dplyr)
 
+# Carregamento da base de nome "RESULTADOS_PB_RN_2025" extraída pelo Duckdb
+if (!exists("RESULTADOS_PB_RN_2025")) {
+  RESULTADOS_PB_RN_2025 <- read.csv(
+    file.choose(),
+    sep = ";",
+    stringsAsFactors = FALSE
+  )
+}
+
 # Checagem inicial
 
 # Conferindo dimensões
